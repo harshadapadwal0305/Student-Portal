@@ -29,7 +29,7 @@ A web-based Student Management System developed using **Python FastAPI, HTML, CS
 ## 📁 Project Structure
 
 ```text
-Student Portal/
+Student-Portal/
 │
 ├── backend/
 │   ├── main.py
@@ -40,44 +40,45 @@ Student Portal/
 │   └── index.html
 │
 ├── requirements.txt
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
 ## ⚙️ Installation and Setup
 
-**1. Clone the repository**
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/harshadapadwal0305/Student-Portal.git
 ```
 
-**2. Open the project folder**
+### 2. Open the project folder
 
 ```bash
 cd Student-Portal
 ```
 
-**3. Install dependencies**
+### 3. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**4. Navigate to the backend folder**
+### 4. Navigate to the backend folder
 
 ```bash
 cd backend
 ```
 
-**5. Run the FastAPI server**
+### 5. Run the FastAPI server
 
 ```bash
 uvicorn main:app --reload
 ```
 
-**6. Open the application**
+### 6. Open the application
 
-Visit:
+Open your browser and visit:
 
 ```text
 http://127.0.0.1:8000
@@ -91,3 +92,6 @@ The main objective of this project is to simplify student record management thro
 
 **Harshada Padwal**
 
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
