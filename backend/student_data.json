@@ -1,0 +1,20 @@
+{
+    "1": {
+        "Name": "Rushi",
+        "Marks": 93.0,
+        "Address": "Pune",
+        "Placed": true
+    },
+    "2": {
+        "Name": "subhash",
+        "Marks": 90.0,
+        "Address": "pune",
+        "Placed": true
+    },
+    "3": {
+        "Name": "Sanjana",
+        "Marks": 88,
+        "Address": "Mumbai",
+        "Placed": true
+    }
+}
