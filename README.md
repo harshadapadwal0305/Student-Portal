@@ -88,6 +88,22 @@ http://127.0.0.1:8000
 
 The main objective of this project is to simplify student record management through a user-friendly web application. It demonstrates backend API development, frontend integration, CRUD operations, data validation, and dashboard visualization.
 
+
+## 📸 Application Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### Dashboard Performance
+![Dashboard Performance](screenshots/dashboard-performance.png)
+
+### Student Records
+![Student Records](screenshots/student-records.png)
+
+### Add Student
+![Add Student](screenshots/add-student.png)
+
+
 ## 👩‍💻 Developed By
 
 **Harshada Padwal**
